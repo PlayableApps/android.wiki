@@ -15,7 +15,7 @@ Our Privacy Policy may change occasionally. We will not reduce your rights under
 ## **About our permissions**
 
 **Instant Mobile Recharge** App asks for permissions to use **CAMERA** and **CALL_PHONE** feature provided by mobile device is used to is to Detect The QR Code without saving the picture.
-Instant Mobile Recharge App asks for CAMERA permissions is for using the camera to Scan and Detect QR Code . Instant Mobile Recharge App uses the CALL_PHONE permissions is to post the detected QR Code from the Camera on Dial Screen.
+Instant Mobile Recharge App asks for **CAMERA** permissions is for using the camera to Scan and Detect QR Code . Instant Mobile Recharge App uses the **CALL_PHONE** permissions is to post the detected QR Code from the Camera on Dial Screen.
 
 Contact Us
 
